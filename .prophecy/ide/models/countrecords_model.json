@@ -1,0 +1,145 @@
+{
+  "id" : "countrecords_model",
+  "metainfo" : {
+    "label" : "countrecords_model",
+    "autoLayout" : false,
+    "staleState" : "none",
+    "sourceSuggestions" : {
+      "sources" : [ ]
+    },
+    "version" : 3
+  },
+  "processes" : {
+    "countrecords_model##bWf2wZ6R" : {
+      "id" : "countrecords_model##bWf2wZ6R",
+      "component" : "TargetModel",
+      "metadata" : {
+        "label" : "countrecords_model",
+        "x" : -80,
+        "y" : -180,
+        "phase" : 0,
+        "macroDependencies" : [ ]
+      },
+      "properties" : {
+        "customQueryDisabled" : true,
+        "customQuery" : false,
+        "incrementalEditorDisabled" : true,
+        "query" : "SELECT * \n\nFROM CountRecords_1\n",
+        "isModel" : true,
+        "incrementalKey" : false,
+        "incremental" : {
+          "expression" : "true"
+        }
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "bVQ2eGTL",
+          "slug" : "CountRecords_1"
+        } ],
+        "outputs" : [ {
+          "id" : "CrVibiTa",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "ToWJoyNLFG6KcnyWSBE74$$1yee6VkmB6-Ddt30gk0uo" : {
+      "id" : "ToWJoyNLFG6KcnyWSBE74$$1yee6VkmB6-Ddt30gk0uo",
+      "component" : "CountRecords",
+      "metadata" : {
+        "label" : "CountRecords_1",
+        "slug" : "CountRecords_1",
+        "x" : -260,
+        "y" : -160,
+        "phase" : 0,
+        "macroDependencies" : [ ]
+      },
+      "properties" : {
+        "relation_name" : [ "SQLStatement_1" ],
+        "_oldMacroProperties" : {
+          "macroName" : "CountRecords",
+          "projectName" : "prophecy_basics",
+          "parameters" : [ {
+            "name" : "relation_name",
+            "value" : "['SQLStatement_1']"
+          }, {
+            "name" : "schema",
+            "value" : "[{\"name\": \"number\", \"dataType\": \"Integer\"}]"
+          }, {
+            "name" : "column_names",
+            "value" : "[]"
+          }, {
+            "name" : "count_method",
+            "value" : "count_all_records"
+          } ]
+        },
+        "schema" : "[{\"name\": \"number\", \"dataType\": \"Integer\"}]",
+        "column_names" : [ ],
+        "count_method" : "count_all_records"
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "04RDVt4REZygbBC3kXBl2$$VwvJLGgBK3pmV1LlkDqch",
+          "slug" : "in0"
+        } ],
+        "outputs" : [ {
+          "id" : "d2qgIoTD3_3VOVg-4k9BK$$Pm3m0Wh8RpNnYAbJiKhSs",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      },
+      "componentInfo" : {
+        "gemId" : "CountRecords_prophecy_basics",
+        "name" : "CountRecords",
+        "projectName" : "prophecy_basics",
+        "sourceProjectName" : "prophecy_basics",
+        "sourceProjectVersion" : "1.0.0"
+      }
+    },
+    "kgMofQveMOT1tjMIQpbAb$$SawvJSyV19rxBBhNlDoJw" : {
+      "id" : "kgMofQveMOT1tjMIQpbAb$$SawvJSyV19rxBBhNlDoJw",
+      "component" : "SQLStatement",
+      "metadata" : {
+        "label" : "SQLStatement_1",
+        "slug" : "SQLStatement_1",
+        "x" : -440,
+        "y" : -160,
+        "phase" : 0,
+        "macroDependencies" : [ ]
+      },
+      "properties" : {
+        "fileTabs" : [ {
+          "path" : "out",
+          "id" : "out",
+          "language" : "sql",
+          "content" : "select 1 as number"
+        } ]
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "uRyaSxJn9wcy0G_PHkc-y$$v_Sf_4cmW_vFPPuhDXBul",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    }
+  },
+  "connections" : [ {
+    "id" : "OyBExkp47H_6ZDirhDXX9$$8l5WVBGqrHwgx5FxX_Zbm",
+    "source" : "ToWJoyNLFG6KcnyWSBE74$$1yee6VkmB6-Ddt30gk0uo",
+    "sourcePort" : "d2qgIoTD3_3VOVg-4k9BK$$Pm3m0Wh8RpNnYAbJiKhSs",
+    "target" : "countrecords_model##bWf2wZ6R",
+    "targetPort" : "bVQ2eGTL"
+  }, {
+    "id" : "LOhY1x3s6ZgT4W8CNwIca$$GgVZJKJTDSu-qhHHaAHg1",
+    "source" : "kgMofQveMOT1tjMIQpbAb$$SawvJSyV19rxBBhNlDoJw",
+    "sourcePort" : "uRyaSxJn9wcy0G_PHkc-y$$v_Sf_4cmW_vFPPuhDXBul",
+    "target" : "ToWJoyNLFG6KcnyWSBE74$$1yee6VkmB6-Ddt30gk0uo",
+    "targetPort" : "04RDVt4REZygbBC3kXBl2$$VwvJLGgBK3pmV1LlkDqch"
+  } ],
+  "component" : "Model"
+}

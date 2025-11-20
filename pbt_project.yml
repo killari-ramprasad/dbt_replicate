@@ -1,0 +1,81 @@
+name: dbt_replicate
+description: ''
+version: 0.0.1
+author: killari.ramprasad@prophecy.io
+language: sql
+buildSystem: ''
+buildSystemDetails: null
+pipelines: {}
+datasets: {}
+templates: {}
+jobs: {}
+gemContainer:
+  languageVersion: ''
+  gemLibsVersion: ''
+  gems: {}
+  dependencies: null
+functions:
+  author: null
+  createdAt: '2025-11-20 06:09:14'
+  udfs: {}
+  udafs: {}
+  expressions: {}
+  airflowFunctions: {}
+  businessRules: {}
+subgraphs: {}
+sqlModels:
+  .prophecy/metadata/sqlmodels/countrecords_model:
+    name: countrecords_model
+    schema:
+      entityType: ''
+      providerType: Databricks
+      fields:
+      - name: total_records
+        dataType:
+          type: Bigint
+    description: null
+    author: killari.ramprasad@prophecy.io
+    files:
+    - models/countrecords_model.sql
+    - .prophecy/ide/models/countrecords_model.json
+    sqlDependencies:
+      models: []
+      datasets: []
+      seeds: []
+      sources: []
+      snapshots: []
+    createdAt: '2025-11-20 06:23:22'
+sqlSnapshots: {}
+sqlTests: {}
+sqlMacros:
+  .prophecy/metadata/sqlmacros/generate_schema_name:
+    name: generate_schema_name
+    macroType: expression
+    description: null
+    author: killari.ramprasad@prophecy.io
+    files:
+    - macros/generate_schema_name.sql
+    - .prophecy/ide/macros/generate_schema_name.json
+    createdAt: '2025-11-20 06:09:24'
+sqlSeeds: {}
+sqlSources: {}
+sqlUnreferencedSources: {}
+sqlPipeline:
+  name: sqlPipeline
+  description: null
+  author: killari.ramprasad@prophecy.io
+  createdAt: '2025-11-20 06:09:14'
+dependencies: []
+projectDependencies:
+  '27':
+    projectUID: 27
+    projectName: prophecy_basics
+    repositoryPath: gitUri=https://github.com/prophecy-io/prophecy-basics&subPath=
+    version: 1.0.4.dev1
+    isDefault: true
+    author: null
+    createdAt: '2025-11-20 06:09:03'
+flags:
+  shouldAddDefaultDependenciesIfAbsent: false
+pipelineConfigurations: {}
+projectConfigurations: {}
