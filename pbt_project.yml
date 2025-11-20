@@ -45,6 +45,27 @@ sqlModels:
       sources: []
       snapshots: []
     createdAt: '2025-11-20 06:23:22'
+  .prophecy/metadata/sqlmodels/ext_model:
+    name: ext_model
+    schema:
+      entityType: ''
+      providerType: Databricks
+      fields:
+      - name: '1'
+        dataType:
+          type: Integer
+    description: null
+    author: killari.ramprasad@prophecy.io
+    files:
+    - models/ext_model.sql
+    - .prophecy/ide/models/ext_model.json
+    sqlDependencies:
+      models: []
+      datasets: []
+      seeds: []
+      sources: []
+      snapshots: []
+    createdAt: '2025-11-20 06:26:18'
 sqlSnapshots: {}
 sqlTests: {}
 sqlMacros:

@@ -24,6 +24,10 @@
     "name" : "countrecords_model",
     "type" : "Model",
     "syncedOnce" : false
+  }, {
+    "name" : "ext_model",
+    "type" : "Model",
+    "syncedOnce" : false
   } ],
   "frontEndLanguage" : "sql"
 }
